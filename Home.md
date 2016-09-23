@@ -89,7 +89,7 @@ Without them your message will be discarded.
 
 For more explanation refer to the [proto](https://github.com/Remote-Oculus-Controller/proto) and the [sheets](https://docs.google.com/spreadsheets/d/1Oy4ajVCVjq2NHR3dN3VcLXvMPwSczzRvMgC31JjsDRA/edit?usp=sharing)
 
-#Intelligence Artificiel
+#Artificial Intelligence
 
 # Customise
 
