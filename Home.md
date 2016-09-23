@@ -1,3 +1,4 @@
+![R.O.C](https://github.com/Happykat/R.O.C-CONTROLS/blob/master/assets/logo-roc-flat.png)
 
 This wiki is still under construction. A lot more information will be added in the nex few weeks.
 
@@ -87,6 +88,8 @@ There 3 important field in the message that need to be configured:
 Without them your message will be discarded.
 
 For more explanation refer to the [proto](https://github.com/Remote-Oculus-Controller/proto) and the [sheets](https://docs.google.com/spreadsheets/d/1Oy4ajVCVjq2NHR3dN3VcLXvMPwSczzRvMgC31JjsDRA/edit?usp=sharing)
+
+#Intelligence Artificiel
 
 # Customise
 
